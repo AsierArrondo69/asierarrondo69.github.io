@@ -656,7 +656,8 @@ p {
 
 .projects-section {
   border-top: 1px solid var(--line);
-  background: #141d16;
+  /*background: #141d16;*/
+  background: var(--surface);
 }
 
 .project-grid {
@@ -902,7 +903,8 @@ p {
 
 .toolkit-section {
   border-top: 1px solid var(--line);
-  background: var(--surface);
+  /*background: var(--surface);*/
+  background: #141d16;
 }
 
 .toolkit-note {
