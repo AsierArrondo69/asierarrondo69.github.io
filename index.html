@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="es">
   <head>
     <meta charset="utf-8">
@@ -6,12 +6,17 @@
     <meta name="theme-color" content="#101812">
     <meta
       name="description"
-      content="Asier Arrondo Abasolo, Coordinador Técnico y Líder Técnico .NET y Azure, con más de 20 años de experiencia en desarrollo FullStack y DevOps."
+      content="Asier Arrondo Abasolo, Analista Funcional y Técnico Senior .NET con más de 20 años de experiencia en análisis, diseño y desarrollo de aplicaciones empresariales Microsoft."
     >
-    <title>Asier Arrondo Abasolo — Coordinador Técnico .NET & Azure</title>
+    <title>Asier Arrondo Abásolo — Analista Funcional y Técnico Senior .NET</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
+          var host=l.location.hostname;
+          var isLocal=host==="localhost"||host==="127.0.0.1"||host==="[::1]";
+          var optedOut=false;
+          try{optedOut=l.localStorage.getItem("clarity-opt-out")==="true";}catch(e){}
+          if(isLocal||optedOut)return;
           c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
           t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
           y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
@@ -33,7 +38,7 @@
       <nav class="navigation shell" aria-label="Navegación principal">
         <a class="wordmark" href="#inicio" aria-label="Asier Arrondo, inicio">
           <span class="wordmark-mark">A<span>.</span></span>
-          <span>ASIER ARRONDO ABASOLO</span>
+          <span>ASIER ARRONDO ABÁSOLO</span>
         </a>
         <button
           class="menu-toggle"
@@ -46,10 +51,12 @@
           <span></span>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#sobre-mi">Perfil</a>
           <a href="#experiencia">Experiencia</a>
+          <a href="#competencias">Competencias</a>
           <a href="#proyectos">Proyectos</a>
-          <a href="#contacto" class="nav-contact">Hablemos <span aria-hidden="true">↗</span></a>
+          <a href="#formacion">Formación</a>
+          <a href="#contacto" class="nav-contact">Contacto <span aria-hidden="true">↗</span></a>
         </div>
       </nav>
     </header>
@@ -58,20 +65,28 @@
       <section class="hero shell" id="inicio" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> KAIXO, SOY ASIER</p>
-          <h1 id="hero-title">Construyo software.<br><span>Lidero equipos.</span></h1>
+          <h1 id="hero-title">Analista Funcional<br><span>& Técnico Senior .NET</span></h1>
           <p class="hero-description">
-            Coordinador Técnico y Líder Técnico .NET & Azure, con más de 20 años
-            de experiencia en desarrollo FullStack y prácticas DevOps.
+            Más de 20 años convirtiendo necesidades de negocio en aplicaciones
+            empresariales: análisis funcional y técnico, desarrollo Full Stack
+            y coordinación de equipos en el ecosistema Microsoft.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#experiencia">
-              Explorar trayectoria <span aria-hidden="true">↓</span>
+              Ver trayectoria <span aria-hidden="true">↓</span>
             </a>
             <a class="text-link" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+            <button class="button button-secondary" type="button" data-print-cv>
+              Guardar como PDF <span aria-hidden="true">↓</span>
+            </button>
           </div>
           <div class="hero-meta" aria-label="Ubicación y experiencia">
-            <span><span class="meta-icon" aria-hidden="true">⌖</span> Bilbao y alrededores</span>
+            <span><span class="meta-icon" aria-hidden="true">⌖</span> Ortuella, País Vasco</span>
             <span><span class="meta-icon" aria-hidden="true">✳</span> Más de 20 años de experiencia</span>
+          </div>
+          <div class="hero-contacts" aria-label="Datos de contacto">
+            <a href="mailto:arrondo@montevideo.com.uy">arrondo@montevideo.com.uy</a>
+            <a href="https://github.com/AsierArrondo69" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
@@ -102,23 +117,26 @@
           </div>
           <div class="intro-body">
             <p class="intro-lead">
-              Soy Coordinador Técnico y Líder Técnico .NET & Azure, con más de
-              20 años de experiencia en desarrollo FullStack y prácticas DevOps.
+              Analista Funcional y Técnico Senior .NET con más de 20 años de
+              experiencia en aplicaciones empresariales Microsoft.
             </p>
             <p>
-              He trabajado en aplicaciones web, plataformas digitales, APIs y
-              soluciones ERP dentro del ecosistema Microsoft: C#, .NET, ASP.NET,
-              Azure y SQL Server. Combino coordinación de equipos, diseño de
-              arquitectura, metodologías ágiles y entrega continua para crear
-              software alineado con las necesidades del negocio.
+              A lo largo de mi trayectoria he participado en todas las fases del
+              ciclo de vida del software: interlocución con usuarios, requisitos,
+              análisis de impacto, diseño, desarrollo, integración, despliegue y
+              soporte. Aporto experiencia como Líder Técnico y Coordinador de
+              Equipos, con foco en soluciones viables, mantenibles y alineadas
+              con el negocio.
             </p>
             <div class="focus-list" aria-label="Áreas de especialización">
               <span>Arquitectura .NET</span>
               <span>Microsoft Azure</span>
+              <span>Análisis funcional y técnico</span>
               <span>Liderazgo técnico</span>
               <span>CI/CD & DevOps</span>
               <span>Desarrollo FullStack</span>
               <span>Metodologías ágiles</span>
+              <span>IA aplicada al desarrollo</span>
             </div>
           </div>
         </div>
@@ -132,8 +150,8 @@
               <h2 id="experience-title">Una trayectoria<br>que suma perspectiva.</h2>
             </div>
             <p class="section-aside">
-              Más de dos décadas de experiencia en desarrollo de software,
-              desde proyectos multimedia y web hasta plataformas digitales.
+              Experiencia en plataformas digitales, ERP, aplicaciones web y
+              sistemas para organizaciones públicas y privadas.
             </p>
           </div>
 
@@ -142,26 +160,32 @@
               <div class="timeline-date">MAR 2026 — SEP 2026</div>
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content">
-                <p class="timeline-role">Jefe de equipo de desarrollo</p>
+                <p class="timeline-role">Jefe de Proyecto / Líder Técnico</p>
                 <p class="timeline-company">Grupo SNB <span>· Plataforma Foreomics</span></p>
                 <p class="timeline-description">
-                  Coordinación técnica, definición de arquitectura y supervisión
-                  de despliegues en Azure para la plataforma Foreomics.
+                  Interlocución con usuarios, análisis y validación de requisitos,
+                  estimación y planificación técnica. Definición de arquitectura,
+                  diseño de APIs REST, coordinación del equipo y gestión del ciclo
+                  de vida y despliegues en Azure.
                 </p>
                 <div class="tag-list">
-                  <span>.NET</span><span>Azure</span><span>Arquitectura</span>
+                  <span>C#</span><span>ASP.NET MVC</span><span>Entity Framework</span>
+                  <span>SQL Server</span><span>Azure</span><span>Cosmos DB</span>
+                  <span>Azure DevOps</span><span>SonarQube</span>
                 </div>
               </div>
             </article>
             <article class="timeline-item">
-              <div class="timeline-date">ENE 2020 — MAR 2026</div>
+              <div class="timeline-date">MAY 2020 — MAR 2026</div>
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content">
                 <p class="timeline-role">Coordinador técnico</p>
                 <p class="timeline-company">Hermeneus World</p>
                 <p class="timeline-description">
-                  Coordinación técnica y desarrollo FullStack de una plataforma
-                  de comercio digital, con responsabilidades DevOps y Scrum Master.
+                  Análisis funcional y técnico, validación de requisitos con
+                  negocio, desarrollo Full Stack, estimación, resolución de
+                  incidencias y análisis de causa raíz. Coordinación técnica y
+                  funciones de Scrum Master en una plataforma de comercio digital.
                 </p>
                 <div class="tag-list">
                   <span>C#</span><span>ASP.NET</span><span>SQL Server</span><span>Azure DevOps</span><span>Scrum</span>
@@ -172,14 +196,15 @@
               <div class="timeline-date">AGO 2019 — ABR 2020</div>
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content">
-                <p class="timeline-role">Analista de programas</p>
+                <p class="timeline-role">Analista Programador (Full Stack / DevOps)</p>
                 <p class="timeline-company">Gertek</p>
                 <p class="timeline-description">
-                  Desarrollo de una plataforma OTA como analista programador
-                  FullStack con funciones DevOps.
+                  Desarrollo de una plataforma OTA, diseño de APIs REST, pruebas
+                  con Postman e integración continua y entrega continua.
                 </p>
                 <div class="tag-list">
-                  <span>FullStack</span><span>DevOps</span><span>.NET</span>
+                  <span>C#</span><span>ASP.NET</span><span>Entity Framework</span>
+                  <span>SQL Server</span><span>Oracle</span><span>Azure DevOps</span>
                 </div>
               </div>
             </article>
@@ -190,10 +215,12 @@
                 <p class="timeline-role">Analista Programador</p>
                 <p class="timeline-company">Fullstep</p>
                 <p class="timeline-description">
-                  Análisis y desarrollo de la plataforma ERP.
+                  Análisis de impacto de cambios y desarrollo de servicios REST
+                  sobre .NET Core para una plataforma ERP.
                 </p>
                 <div class="tag-list">
-                  <span>ERP</span><span>Desarrollo de software</span>
+                  <span>.NET Core</span><span>Entity Framework</span>
+                  <span>SQL Server</span><span>REST</span>
                 </div>
               </div>
             </article>
@@ -201,11 +228,12 @@
               <div class="timeline-date">NOV 2007 — AGO 2018</div>
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content">
-                <p class="timeline-role">Programador full stack</p>
+                <p class="timeline-role">Analista Programador</p>
                 <p class="timeline-company">BATZ Coop. <span>· Freelance</span></p>
                 <p class="timeline-description">
-                  Desarrollo de aplicaciones web para control de documentación,
-                  gestión de incidencias de ERP y gestión avanzada de calidad.
+                  Desarrollo y evolución de soluciones para control documental,
+                  gestión de incidencias y calidad, además de aplicaciones web
+                  con tecnologías Microsoft.
                 </p>
                 <div class="tag-list">
                   <span>Aplicaciones web</span><span>Análisis funcional</span><span>ERP</span>
@@ -228,7 +256,7 @@
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content">
                 <p class="timeline-role">Analista Funcional</p>
-                <p class="timeline-company">IT Deusto / Arrasate Sitemas</p>
+                <p class="timeline-company">IT Deusto / Arrasate Sistemas</p>
                 <p class="timeline-description">
                   Análisis funcional y desarrollo web para Caja Laboral y Fagor,
                   incluidos servicios bancarios y objetivos empresariales.
@@ -263,12 +291,14 @@
               <div class="timeline-date">MAR 2001 — FEB 2004</div>
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content">
-                <p class="timeline-role">Programador full stack</p>
+                <p class="timeline-role">Analista Programador</p>
                 <p class="timeline-company">SERIKAT</p>
                 <p class="timeline-description">
-                  Desarrollo de webs y sistemas de gestión para administraciones
-                  públicas y organizaciones, entre ellas la Diputación Foral de
-                  Bizkaia, el Teatro Arriaga y BBVA.
+                  Desarrollo de webs y sistemas para la Diputación Foral de
+                  Bizkaia, entre ellos procedimientos y normas, IETB, Red
+                  Parekatuz, SMS, Playas, Promoción económica, Afecciones de
+                  tráfico, Urbanismo y Turismo. También, gestión de pedidos para
+                  Quinton Hazell, Web Álava y formación online para Telefónica.
                 </p>
               </div>
             </article>
@@ -308,7 +338,7 @@
               <h2 id="projects-title">Soluciones reales.<br>Retos distintos.</h2>
             </div>
             <p class="section-aside">
-              Proyectos destacados y una aplicación personal desarrollada con Blazor.
+              Experiencia práctica en plataformas de comercio digital y gestión empresarial.
             </p>
           </div>
           <div class="project-grid">
@@ -323,8 +353,8 @@
               <h3>Plataforma Foreomics</h3>
               <p>Grupo SNB</p>
               <p class="project-description">
-                Coordinación técnica, definición de arquitectura y supervisión
-                de despliegues en Azure.
+                Interlocución con usuarios, análisis de requisitos, coordinación
+                técnica, diseño de APIs y despliegues en Azure.
               </p>
               <div class="tag-list"><span>.NET</span><span>Azure</span><span>Arquitectura</span></div>
             </article>
@@ -337,8 +367,8 @@
               <h3>Comercio digital</h3>
               <p>HermeneusWorld</p>
               <p class="project-description">
-                Desarrollo FullStack y coordinación técnica de una plataforma
-                de comercio digital.
+                Desarrollo Full Stack, coordinación técnica y automatización del
+                ciclo de entrega.
               </p>
               <div class="tag-list"><span>C#</span><span>ASP.NET</span><span>Azure DevOps</span><span>Scrum</span></div>
             </article>
@@ -353,71 +383,51 @@
               <h3>Plataforma ERP</h3>
               <p>Fullstep</p>
               <p class="project-description">
-                Análisis y desarrollo de la plataforma ERP.
+                Análisis de impacto y desarrollo de servicios REST sobre .NET Core.
               </p>
-              <div class="tag-list"><span>ASP.NET</span><span>VB.NET</span><span>SQL Server</span><span>Oracle</span></div>
+              <div class="tag-list"><span>.NET Core</span><span>Entity Framework</span><span>SQL Server</span><span>API REST</span></div>
             </article>
-            <article class="project-card">
-              <div class="project-topline"><span>04</span><span>MAYO 2026 · PROYECTO PERSONAL</span></div>
-              <h3>Sprint Calculator</h3>
-              <p>Aplicación Blazor</p>
-              <p class="project-description">
-                Sistema para calcular las horas disponibles de desarrollo durante
-                un sprint, creado para explorar Blazor.
-              </p>
-              <div class="tag-list"><span>Blazor</span></div>
-              <div class="project-links">
-                <a href="https://github.com/AsierArrondo69/SprintCalculator" target="_blank" rel="noreferrer">Código fuente ↗</a>
-                <a href="https://sprintcalculatorauto.azurewebsites.net/" target="_blank" rel="noreferrer">Aplicación ↗</a>
-              </div>
-            </article>
-          </div>
-          <div class="portfolio-sites">
-            <h3>Sitios web incluidos en mi portfolio</h3>
-            <div class="project-links">
-              <a href="https://eup.bbk.eus/es-ES/" target="_blank" rel="noreferrer">EUP · BBK ↗</a>
-              <a href="https://www.mercado47.com/es-ES/" target="_blank" rel="noreferrer">Mercado47 ↗</a>
-              <a href="https://www.mercatsaunclic.barcelona/es-ES/" target="_blank" rel="noreferrer">Mercats a un clic ↗</a>
-            </div>
           </div>
         </div>
       </section>
 
-      <section class="toolkit-section section-pad" aria-labelledby="toolkit-title">
+      <section class="toolkit-section section-pad" id="competencias" aria-labelledby="toolkit-title">
         <div class="shell toolkit-grid">
           <div class="section-heading">
             <p class="eyebrow">04 / CAJA DE HERRAMIENTAS</p>
             <h2 id="toolkit-title">Mi stack,<br>en contexto.</h2>
-            <p class="toolkit-note">
-              Tecnología al servicio de productos mantenibles y equipos autónomos.
-            </p>
+            <p class="toolkit-note">Competencias funcionales, técnicas y de gestión del ciclo de vida.</p>
           </div>
           <div class="toolkit-list">
             <div class="toolkit-row">
               <h3>Desarrollo</h3>
-              <p>C# <span>·</span> .NET <span>·</span> .NET Core <span>·</span> ASP.NET Core <span>·</span> ASP.NET <span>·</span> VB.NET <span>·</span> Blazor</p>
+              <p>C# <span>·</span> .NET Framework <span>·</span> .NET Core / .NET <span>·</span> ASP.NET <span>·</span> MVC <span>·</span> Web API <span>·</span> Entity Framework <span>·</span> APIs REST <span>·</span> Arquitectura multicapa <span>·</span> SOLID</p>
             </div>
             <div class="toolkit-row">
               <h3>Cloud & DevOps</h3>
-              <p>Microsoft Azure <span>·</span> Azure DevOps <span>·</span> CI/CD <span>·</span> Git <span>·</span> GitFlow <span>·</span> GitLab <span>·</span> SonarQube</p>
+              <p>Microsoft Azure <span>·</span> Application Insights <span>·</span> Azure DevOps <span>·</span> Pipelines YAML <span>·</span> CI/CD <span>·</span> Git <span>·</span> GitFlow <span>·</span> SonarQube <span>·</span> IIS <span>·</span> Jira <span>·</span> Postman</p>
             </div>
             <div class="toolkit-row">
               <h3>Datos</h3>
-              <p>Microsoft SQL Server <span>·</span> Oracle <span>·</span> DB2 <span>·</span> PL/SQL <span>·</span> Entity Framework Core</p>
+              <p>SQL Server (T-SQL) <span>·</span> Oracle (PL/SQL) <span>·</span> Cosmos DB <span>·</span> Diseño y optimización de consultas SQL</p>
             </div>
             <div class="toolkit-row">
               <h3>Web & herramientas</h3>
-              <p>JavaScript <span>·</span> HTML5 <span>·</span> CSS <span>·</span> jQuery <span>·</span> AJAX <span>·</span> Bootstrap <span>·</span> IIS <span>·</span> Visual Studio <span>·</span> Postman <span>·</span> Jira</p>
+              <p>HTML5 <span>·</span> CSS3 <span>·</span> JavaScript <span>·</span> jQuery <span>·</span> Bootstrap <span>·</span> ASP.NET WebForms <span>·</span> ASP.NET MVC</p>
             </div>
             <div class="toolkit-row">
-              <h3>Forma de trabajo</h3>
-              <p>Scrum <span>·</span> Scrum Master <span>·</span> Coordinación de equipos <span>·</span> Liderazgo técnico <span>·</span> Análisis funcional <span>·</span> DevOps</p>
+              <h3>Análisis y gestión</h3>
+              <p>Toma y análisis de requisitos <span>·</span> Especificaciones funcionales y técnicas <span>·</span> Análisis de impacto <span>·</span> Estimación <span>·</span> Validación funcional <span>·</span> Coordinación negocio-desarrollo <span>·</span> Causa raíz <span>·</span> Aplicaciones legacy <span>·</span> Scrum <span>·</span> Agile</p>
+            </div>
+            <div class="toolkit-row">
+              <h3>IA aplicada</h3>
+              <p>GitHub Copilot <span>·</span> Microsoft 365 Copilot <span>·</span> Generación asistida de código y documentación <span>·</span> Automatización de tareas de análisis y desarrollo</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="learning-section section-pad" aria-labelledby="learning-title">
+      <section class="learning-section section-pad" id="formacion" aria-labelledby="learning-title">
         <div class="shell learning-grid">
           <div>
             <p class="eyebrow">05 / FORMACIÓN</p>
@@ -426,38 +436,53 @@
           <div class="learning-items">
             <article>
               <span class="learning-year">2026 — EN CURSO</span>
-              <h3>Data Engineering e Inteligencia Artificial</h3>
+              <h3>Data Engineering &amp; Inteligencia Artificial</h3>
               <p>Lanbide · Saiatuz · 960 h</p>
             </article>
             <article>
-              <span class="learning-year">2026</span>
+              <span class="learning-year">NOVIEMBRE 2026</span>
+              <h3>Python: introducción al desarrollo de aplicaciones orientadas a objetos</h3>
+              <p>Lanbide · Ipartek · 30 h</p>
+            </article>
+            <article>
+              <span class="learning-year">OCTUBRE 2026</span>
+              <h3>HTML5 y CSS3: nuevas APIs y recursos React</h3>
+              <p>Lanbide · Ipartek · 25 h</p>
+            </article>
+            <article>
+              <span class="learning-year">SEPTIEMBRE 2026</span>
               <h3>Excel avanzado y Power BI</h3>
               <p>Lanbide · Ipartek · 150 h</p>
             </article>
             <article>
-              <span class="learning-year">1995 — 1999</span>
-              <h3>Informática de gestión (multimedia e internet)</h3>
+              <span class="learning-year">MAYO 2008</span>
+              <h3>ASP.NET</h3>
+              <p>Formación Batz</p>
+            </article>
+            <article>
+              <span class="learning-year">MAYO 2006</span>
+              <h3>.NET</h3>
+              <p>36 h</p>
+            </article>
+            <article>
+              <span class="learning-year">JUNIO 1999</span>
+              <h3>Informática de Gestión (Internet y Multimedia)</h3>
               <p>Centro Vasco de Nuevas Profesiones</p>
             </article>
             <article>
-              <span class="learning-year">1993 — 1995</span>
-              <h3>Módulo III · Mantenimiento de Máquinas y Sistemas</h3>
-              <p>Instituto de Formación Profesional Minas</p>
+              <span class="learning-year">JUNIO 1995</span>
+              <h3>Mantenimiento de Máquinas y Sistemas Automatizados · Grado superior</h3>
+              <p>Instituto de Formación Profesional Minas · Módulo III</p>
             </article>
             <article>
-              <span class="learning-year">1992 — 1993</span>
-              <h3>Primer curso de Ingeniería Técnica de Minas</h3>
-              <p>EUIT de Minas · UPV/EHU</p>
+              <span class="learning-year">JUNIO 1993</span>
+              <h3>1.º de Ingeniería Técnica de Minas</h3>
+              <p>Escuela Universitaria de Ingeniería Técnica de Minas · UPV/EHU</p>
             </article>
             <article>
-              <span class="learning-year">1987 — 1992</span>
+              <span class="learning-year">JULIO 1992</span>
               <h3>Bachiller técnico industrial</h3>
               <p>Centro de Formación Profesional de Muskiz</p>
-            </article>
-            <article>
-              <span class="learning-year">IDIOMAS</span>
-              <h3>Euskera e inglés</h3>
-              <p>Euskera: alto · Inglés: nivel medio escrito (A2)</p>
             </article>
           </div>
         </div>
@@ -481,6 +506,11 @@
               target="_blank"
               rel="noreferrer"
             >LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/AsierArrondo69" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="language-summary">
+            <span><strong>Euskera</strong> · Alto (hablado, leído y escrito; 9.º AEK)</span>
+            <span><strong>Inglés</strong> · A2 (lectura y escritura)</span>
           </div>
         </div>
       </section>
@@ -490,9 +520,9 @@
       <div class="shell footer-inner">
         <a class="wordmark footer-wordmark" href="#inicio">
           <span class="wordmark-mark">A<span>.</span></span>
-          <span>ASIER ARRONDO ABASOLO</span>
+          <span>ASIER ARRONDO ABÁSOLO</span>
         </a>
-        <p>Asistencia de IA en diseño y desarrollo <span aria-hidden="true">✳</span> <span id="current-year"></span> · Analítica: Microsoft Clarity</p>
+        <p><span id="current-year"></span> · CV profesional · Microsoft Clarity</p>
         <a class="back-to-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
       </div>
     </footer>

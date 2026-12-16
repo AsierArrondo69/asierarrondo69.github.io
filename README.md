@@ -1,6 +1,8 @@
-# Portafolio de Asier Arrondo Abasolo
+# CV y portafolio de Asier Arrondo Abásolo
 
-Portafolio personal adaptable, desarrollado con HTML, CSS y JavaScript nativos.
+CV y portafolio profesional adaptable, desarrollado con HTML, CSS y JavaScript nativos.
+Incluye experiencia, competencias, formación y datos de contacto; desde «Guardar
+como PDF» se puede imprimir o guardar una copia en PDF desde el navegador.
 
 ## Desarrollo local
 
@@ -10,7 +12,7 @@ Abre `index.html` en un navegador para ver el sitio. No requiere dependencias ni
 
 - `index.html`: contenido y estructura del portafolio.
 - `styles.css`: estilos y diseño responsive.
-- `script.js`: menú móvil y año del pie de página.
+- `script.js`: menú móvil, año del pie de página e impresión del CV.
 
 ## Analítica
 

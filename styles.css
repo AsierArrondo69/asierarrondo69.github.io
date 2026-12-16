@@ -254,6 +254,20 @@ p {
   color: var(--accent);
 }
 
+.button-secondary {
+  min-height: 44px;
+  padding-inline: 14px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.button-secondary:hover {
+  border-color: rgba(194, 243, 107, 0.55);
+  background: rgba(194, 243, 107, 0.06);
+}
+
 .hero-meta {
   display: flex;
   flex-wrap: wrap;
@@ -273,6 +287,24 @@ p {
 .meta-icon {
   color: var(--accent);
   font-size: 15px;
+}
+
+.hero-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+  color: #c3cec5;
+  font-family: var(--mono);
+  font-size: 10px;
+}
+
+.hero-contacts a:hover {
+  color: var(--accent);
+}
+
+.hero-contacts a span {
+  color: var(--accent);
 }
 
 .hero-visual {
@@ -1007,6 +1039,19 @@ p {
   color: var(--accent);
 }
 
+.language-summary {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  margin-top: 30px;
+  color: #c1cdbf;
+  font-size: 11px;
+}
+
+.language-summary strong {
+  color: var(--accent);
+}
+
 .site-footer {
   background: #101812;
 }
@@ -1285,6 +1330,11 @@ p {
     gap: 16px;
   }
 
+  .hero-contacts {
+    flex-direction: column;
+    gap: 9px;
+  }
+
   .hero-meta {
     flex-direction: column;
     gap: 11px;
@@ -1327,6 +1377,12 @@ p {
     width: 100%;
     text-align: center;
   }
+
+  .language-summary {
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1337,5 +1393,119 @@ p {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    --ink: #172019;
+    --muted: #4b574e;
+    --dim: #59645b;
+    --surface: #fff;
+    --surface-raised: #fff;
+    --surface-soft: #f3f5f2;
+    --line: rgba(23, 32, 25, 0.18);
+    --accent: #456b1f;
+    --accent-dark: #fff;
+  }
+
+  @page {
+    margin: 15mm;
+  }
+
+  body {
+    background: #fff;
+    color: #172019;
+    font-size: 10pt;
+  }
+
+  .site-header,
+  .hero-visual,
+  .scroll-cue,
+  .hero-actions,
+  .site-footer,
+  .skip-link {
+    display: none !important;
+  }
+
+  .shell {
+    width: 100%;
+  }
+
+  .hero {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    padding-block: 0 16px;
+  }
+
+  .hero-description,
+  .intro-body > p:not(.intro-lead),
+  .timeline-description,
+  .toolkit-row p,
+  .learning-items p,
+  .contact-copy {
+    color: #354139;
+  }
+
+  .hero-contacts {
+    margin-top: 12px;
+  }
+
+  .section-pad,
+  .contact-section {
+    padding-block: 24px;
+  }
+
+  .intro-section,
+  .projects-section,
+  .toolkit-section,
+  .learning-section,
+  .contact-section,
+  .experience-section {
+    border-color: #cbd1cb;
+    background: #fff;
+  }
+
+  .section-heading-wide {
+    margin-bottom: 24px;
+  }
+
+  .timeline-item,
+  .project-card,
+  .learning-items article {
+    break-inside: avoid;
+  }
+
+  .timeline::before {
+    background: #8b9b80;
+  }
+
+  .timeline-marker {
+    border-color: #fff;
+  }
+
+  .project-card,
+  .focus-list span,
+  .tag-list span,
+  .toolkit-list {
+    background: #fff;
+  }
+
+  .project-card {
+    border-color: #cbd1cb;
+  }
+
+  .contact-inner {
+    text-align: left;
+  }
+
+  .contact-links,
+  .language-summary {
+    justify-content: flex-start;
+  }
+
+  a {
+    color: inherit;
   }
 }

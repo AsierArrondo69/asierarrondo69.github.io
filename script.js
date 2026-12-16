@@ -1,9 +1,14 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 const currentYear = document.querySelector("#current-year");
+const printButton = document.querySelector("[data-print-cv]");
 
 if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
+}
+
+if (printButton) {
+  printButton.addEventListener("click", () => window.print());
 }
 
 if (menuToggle && navLinks) {
