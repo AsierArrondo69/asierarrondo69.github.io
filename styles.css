@@ -153,11 +153,11 @@ button:focus-visible {
 .hero {
   position: relative;
   display: grid;
-  min-height: 644px;
+  min-height: 0;
   grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
   gap: 45px;
-  padding-block: 74px 110px;
+  padding-block: 64px;
 }
 
 .hero-copy {
@@ -481,7 +481,7 @@ p {
 }
 
 .section-pad {
-  padding-block: 112px;
+  padding-block: 64px;
 }
 
 .intro-section {
@@ -557,7 +557,7 @@ p {
   align-items: end;
   justify-content: space-between;
   gap: 30px;
-  margin-bottom: 68px;
+  margin-bottom: 48px;
 }
 
 .section-aside {
@@ -1071,7 +1071,7 @@ p {
 }
 
 .contact-section {
-  padding-block: 106px 84px;
+  padding-block: 64px;
   background:
     radial-gradient(ellipse at 82% 16%, rgba(194, 243, 107, 0.11), transparent 35%),
     #25351f;
@@ -1159,13 +1159,13 @@ p {
 
 @media (min-width: 1400px) {
   .hero {
-    min-height: 720px;
+    min-height: 0;
   }
 }
 
 @media (max-width: 900px) {
   .hero {
-    min-height: 590px;
+    min-height: 0;
     grid-template-columns: 1.05fr 0.95fr;
     gap: 15px;
   }
@@ -1264,10 +1264,10 @@ p {
   }
 
   .hero {
-    min-height: auto;
+    min-height: 0;
     grid-template-columns: 1fr;
     gap: 12px;
-    padding-block: 74px 95px;
+    padding-block: 56px;
   }
 
   .hero h1 {
@@ -1294,7 +1294,7 @@ p {
   }
 
   .section-pad {
-    padding-block: 78px;
+    padding-block: 56px;
   }
 
   .intro-grid,
@@ -1380,7 +1380,7 @@ p {
   }
 
   .contact-section {
-    padding-block: 78px 64px;
+    padding-block: 56px;
   }
 
   .contact-inner h2 {
