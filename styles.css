@@ -1121,19 +1121,6 @@ p {
   color: var(--accent);
 }
 
-.language-summary {
-  display: flex;
-  justify-content: center;
-  gap: 26px;
-  margin-top: 30px;
-  color: #c1cdbf;
-  font-size: 11px;
-}
-
-.language-summary strong {
-  color: var(--accent);
-}
-
 .site-footer {
   background: #101812;
 }
@@ -1460,11 +1447,6 @@ p {
     text-align: center;
   }
 
-  .language-summary {
-    align-items: center;
-    flex-direction: column;
-    gap: 10px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1582,8 +1564,7 @@ p {
     text-align: left;
   }
 
-  .contact-links,
-  .language-summary {
+  .contact-links {
     justify-content: flex-start;
   }
 
